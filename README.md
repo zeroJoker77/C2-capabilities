@@ -1,8 +1,8 @@
 ## Red Team C2 — Capabilities Overview
 
 A custom Command & Control framework built for authorized Red Team engagements, used to simulate realistic adversary behavior during assessments.
+Originally built in 2020 during penetration testing engagements; refactored and open-sourced in 2026.
 
-> Originally built in 2020 during penetration testing engagements; refactored and open-sourced in 2026.
 > **Note:** Source code for this project is kept private. This repository exists to describe its purpose and capabilities at a high level, not to distribute or document implementation details.
 
 ## Purpose
